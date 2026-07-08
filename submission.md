@@ -51,4 +51,7 @@ When a user views a playlist, the client application issues an HTTP GET request 
 * **Centralized Application Factory**: `app.py` isolates context creation inside `create_app()`. This prevents circular dependency paths, allows isolated configuration injection during automated text fixtures, and avoids multiple definitions of the global `db` controller.
 
 ## Screenshot 
-![Git Log Screenshot](Screenshot (272)-1.png)
+![Step 1](Screenshot (272).png)
+![Step 2](Screenshot (273).png)
+![Step 3](Screenshot (274).png)
+![Step 4](Screenshot (275).png)
