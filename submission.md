@@ -1,4 +1,6 @@
 # Codebase Map: Mixtape
+## AI Usage
+ - I used Gemini to assist with the inital setup as well as summarizing the the instructions given in each milestone making the concept simpler and allowing it to wxplain to me the steps that i needed to take. When given 'seed_data.py' and it failed i asked the ai tool to explain what exactly was causing it to have an error and it responded with the fact that my environment was not active. I shared the services file with gemini. It pointed out the problems that was wrong witgh the code, and stated that the last song in the playlist was getting cut off. Additionally, the ai explained that 'distinct()'was causing double search results and the missing notifiction line for song ratings.
 
 ## 1. Architectural Layers & Responsibilities
 
