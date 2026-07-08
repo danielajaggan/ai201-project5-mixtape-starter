@@ -49,3 +49,6 @@ When a user views a playlist, the client application issues an HTTP GET request 
 * **Controller-Service Delegation**: Routes avoid writing complex logic or running direct database queries. Every route acts as an explicit controller that parses input parameters and instantly hands execution down to a dedicated service file.
 * **Explicit Join Tables with Metadata Fields**: Instead of a generic `db.relationship` many-to-many shorthand mapping, components like playlists use an explicit association table (`playlist_entries`). This layout allows the database to attach custom attributes (like track `position`) directly to the relational link.
 * **Centralized Application Factory**: `app.py` isolates context creation inside `create_app()`. This prevents circular dependency paths, allows isolated configuration injection during automated text fixtures, and avoids multiple definitions of the global `db` controller.
+
+## Screenshot 
+![Git Log Screenshot](Screenshot (272)-1.png)
